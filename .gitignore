@@ -1,0 +1,8 @@
+build/
+*.o
+*.a
+*.so
+*.out
+debug_practice
+calculator
+test_calculator
